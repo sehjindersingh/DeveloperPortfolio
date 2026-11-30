@@ -1,0 +1,17 @@
+LINUX SYSTEM PROFILE
+
+Operating System: Ubuntu Linux
+Shell: Bash
+User: omen
+Hostname: LAPTOP-53ELNE2T
+Kernel: 6.18.58.1-microsoft-standard-WSL2
+
+COMMANDS USED:
+
+pwd - Shows current directory.
+whoami - Shows current user.
+uname - Shows system information.
+ls -la - Lists files including hidden files.
+df -h - Shows disk usage.
+free -h - Shows memory usage.
+date - Shows date and time.
